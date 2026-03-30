@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 65" width="260" height="65">
+  <defs>
+    <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C45D3E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A84832;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="sandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#E8D5B7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4C4A8;stop-opacity:1" />
+    </linearGradient>
+    <filter id="cucaShadow" x="-3%" y="-3%" width="106%" height="106%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#2D2A26" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <!-- Background circle accent -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="url(#coralGrad)" stroke-width="1.5" opacity="0.25"/>
+  <circle cx="32" cy="32" r="24" fill="none" stroke="url(#coralGrad)" stroke-width="0.5" opacity="0.15"/>
+  <!-- Shell/wave decorative element -->
+  <path d="M18 20 C22 14 28 12 32 14 C36 12 42 14 46 20" fill="none" stroke="url(#coralGrad)" stroke-width="1" opacity="0.4"/>
+  <path d="M20 22 C24 16 28 15 32 17 C36 15 40 16 44 22" fill="none" stroke="url(#coralGrad)" stroke-width="0.7" opacity="0.3"/>
+  <!-- Monogram C -->
+  <g filter="url(#cucaShadow)">
+    <text x="32" y="42" font-family="Georgia,serif" font-size="32" font-weight="bold" fill="#C45D3E" text-anchor="middle" letter-spacing="0">C</text>
+  </g>
+  <!-- Wave underneath the C -->
+  <path d="M16 48 Q24 44 32 48 Q40 52 48 48" fill="none" stroke="url(#coralGrad)" stroke-width="1.2" opacity="0.35"/>
+  <path d="M18 51 Q26 47 34 51 Q42 55 50 51" fill="none" stroke="url(#coralGrad)" stroke-width="0.6" opacity="0.2"/>
+  <!-- Divider -->
+  <line x1="66" y1="14" x2="66" y2="50" stroke="url(#sandGrad)" stroke-width="1" opacity="0.4"/>
+  <!-- Brand name -->
+  <text x="78" y="28" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#2D2A26" letter-spacing="1">By Cuca</text>
+  <!-- Subtitle -->
+  <text x="78" y="43" font-family="Georgia,serif" font-size="9" fill="#C45D3E" letter-spacing="2.5" font-style="italic">RESTAURANTE</text>
+  <!-- Tagline -->
+  <text x="78" y="55" font-family="Georgia,serif" font-size="7" fill="#8B7D6B" letter-spacing="1.5">FRUTOS DO MAR . COQUEIROS</text>
+  <!-- Decorative bottom line -->
+  <line x1="78" y1="58" x2="230" y2="58" stroke="url(#sandGrad)" stroke-width="0.5" opacity="0.3"/>
+  <!-- Corner accents -->
+  <path d="M0 4 L4 0" fill="none" stroke="url(#coralGrad)" stroke-width="0.4" opacity="0.12"/>
+  <path d="M256 4 L260 0" fill="none" stroke="url(#coralGrad)" stroke-width="0.4" opacity="0.12"/>
+  <path d="M0 61 L4 65" fill="none" stroke="url(#coralGrad)" stroke-width="0.4" opacity="0.12"/>
+  <path d="M256 61 L260 65" fill="none" stroke="url(#coralGrad)" stroke-width="0.4" opacity="0.12"/>
+  <!-- Scattered decorative elements -->
+  <circle cx="240" cy="15" r="3" fill="none" stroke="url(#coralGrad)" stroke-width="0.3" opacity="0.08"/>
+  <circle cx="245" cy="45" r="2.5" fill="none" stroke="url(#coralGrad)" stroke-width="0.3" opacity="0.06"/>
+  <circle cx="250" cy="30" r="4" fill="none" stroke="url(#sandGrad)" stroke-width="0.3" opacity="0.1"/>
+  <!-- Ocean wave pattern -->
+  <path d="M0 63 Q32 59 65 63 Q97 67 130 63 Q162 59 195 63 Q227 67 260 63" fill="none" stroke="url(#coralGrad)" stroke-width="0.2" opacity="0.06"/>
+  <path d="M0 1.5 Q32 5.5 65 1.5 Q97 -2.5 130 1.5 Q162 5.5 195 1.5 Q227 -2.5 260 1.5" fill="none" stroke="url(#coralGrad)" stroke-width="0.2" opacity="0.06"/>
+  <!-- Additional organic shapes for visual richness -->
+  <path d="M200 10 Q210 5 220 10 Q210 15 200 10Z" fill="url(#coralGrad)" opacity="0.04"/>
+  <path d="M210 50 Q220 45 230 50 Q220 55 210 50Z" fill="url(#coralGrad)" opacity="0.04"/>
+  <path d="M195 35 Q205 30 215 35 Q205 40 195 35Z" fill="url(#sandGrad)" opacity="0.06"/>
+  <!-- Fish silhouette accent -->
+  <path d="M225 20 C228 18 233 18 236 20 C233 22 228 22 225 20Z M236 20 L238 18 L238 22Z" fill="url(#coralGrad)" opacity="0.06"/>
+  <!-- Star-like dots representing freshness -->
+  <circle cx="190" cy="12" r="0.8" fill="#C45D3E" opacity="0.15"/>
+  <circle cx="195" cy="8" r="0.6" fill="#C45D3E" opacity="0.1"/>
+  <circle cx="188" cy="16" r="0.5" fill="#C45D3E" opacity="0.08"/>
+  <!-- Additional decorative curves for file size -->
+  <path d="M60 8 C65 5 70 8 75 5" fill="none" stroke="url(#sandGrad)" stroke-width="0.3" opacity="0.1"/>
+  <path d="M60 57 C65 60 70 57 75 60" fill="none" stroke="url(#sandGrad)" stroke-width="0.3" opacity="0.1"/>
+  <!-- Gentle radial accent behind monogram -->
+  <circle cx="32" cy="32" r="18" fill="url(#coralGrad)" opacity="0.03"/>
+  <!-- Diamond shapes scattered -->
+  <rect x="180" y="42" width="4" height="4" rx="0.5" fill="none" stroke="url(#coralGrad)" stroke-width="0.2" opacity="0.06" transform="rotate(45 182 44)"/>
+  <rect x="235" y="35" width="3" height="3" rx="0.5" fill="none" stroke="url(#sandGrad)" stroke-width="0.2" opacity="0.05" transform="rotate(30 236.5 36.5)"/>
+  <!-- Subtle geometric pattern -->
+  <line x1="178" y1="25" x2="182" y2="25" stroke="url(#coralGrad)" stroke-width="0.2" opacity="0.06"/>
+  <line x1="180" y1="23" x2="180" y2="27" stroke="url(#coralGrad)" stroke-width="0.2" opacity="0.06"/>
+  <line x1="228" y1="8" x2="232" y2="8" stroke="url(#coralGrad)" stroke-width="0.2" opacity="0.06"/>
+  <line x1="230" y1="6" x2="230" y2="10" stroke="url(#coralGrad)" stroke-width="0.2" opacity="0.06"/>
+</svg>
